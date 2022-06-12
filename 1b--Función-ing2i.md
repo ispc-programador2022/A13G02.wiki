@@ -1,0 +1,1 @@
+1b- Función ing2i
