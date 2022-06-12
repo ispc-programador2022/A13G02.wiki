@@ -1,0 +1,1 @@
+1c- Función ing2s
